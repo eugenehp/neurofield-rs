@@ -1,6 +1,6 @@
 [package]
 name = "neurofield"
-version = "0.0.1"
+version = "0.0.2"
 edition = "2021"
 description = "Rust library and TUI for the Neurofield Q21 20-channel EEG amplifier over PCAN-USB"
 keywords = ["eeg", "neurofield", "q21", "canbus", "pcan"]

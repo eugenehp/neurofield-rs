@@ -63,10 +63,10 @@ Use `neurofield` as a library in your own project:
 ```toml
 [dependencies]
 # Full build (includes the ratatui TUI feature):
-neurofield = "0.0.1"
+neurofield = "0.0.2"
 
 # Library only — skips ratatui / crossterm compilation:
-neurofield = { version = "0.0.1", default-features = false }
+neurofield = { version = "0.0.2", default-features = false }
 ```
 
 ```rust

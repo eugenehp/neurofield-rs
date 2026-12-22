@@ -752,7 +752,7 @@ dependencies = [
 
 [[package]]
 name = "neurofield"
-version = "0.0.1"
+version = "0.0.2"
 dependencies = [
  "crossterm",
  "env_logger",
